@@ -1,0 +1,1145 @@
+<!DOCTYPE html>
+<html lang="th" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ครูอภิวัฒน์ แก้วดี | เว็บไซต์พอร์ตโฟลิโอและสื่อการเรียนรู้ยุคใหม่</title>
+    <!-- Google Fonts: Kanit for modern Thai look -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Kanit', 'sans-serif'],
+                    },
+                    colors: {
+                        primary: {
+                            50: '#f0f7ff',
+                            100: '#e0effe',
+                            200: '#bae0fd',
+                            300: '#7cc8fc',
+                            400: '#38abf8',
+                            500: '#0e90e9',
+                            600: '#0273ca',
+                            700: '#035ca3',
+                            800: '#074e87',
+                            900: '#0c4270',
+                            950: '#082a4a',
+                        },
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- FontAwesome for Premium Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom Core CSS for Smooth Animations & Glassmorphism -->
+    <style>
+        .glass {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+        .glass-dark {
+            background: rgba(15, 23, 42, 0.8);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+        .text-gradient {
+            background: linear-gradient(135deg, #0273ca 0%, #082a4a 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .bg-gradient-premium {
+            background: linear-gradient(135deg, #f0f7ff 0%, #e0effe 100%);
+        }
+        .bg-gradient-hero {
+            background: radial-gradient(circle at top right, rgba(224, 239, 254, 0.8) 0%, rgba(255, 255, 255, 1) 70%);
+        }
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f5f9;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #bae0fd;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #38abf8;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans selection:bg-primary-200 selection:text-primary-900 overflow-x-hidden">
+
+    <!-- TOP BAR -->
+    <div class="bg-primary-900 text-white text-xs sm:text-sm py-2 px-4 text-center font-light">
+        <span class="inline-block animate-pulse mr-2">📢</span> ยินดีต้อนรับสู่แหล่งเรียนรู้ดิจิทัลและคลังสื่อการสอนออนไลน์สำหรับนักเรียนและเพื่อนครู
+    </div>
+
+    <!-- STICKY HEADER -->
+    <header class="sticky top-0 z-50 transition-all duration-300 w-full glass border-b border-white/40 shadow-sm" id="main-header">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <div class="flex items-center space-x-3">
+                    <div class="w-10 h-10 rounded-full bg-primary-600 flex items-center justify-center text-white font-bold shadow-md shadow-primary-200">
+                        <i class="fa-solid fa-graduation-cap text-lg"></i>
+                    </div>
+                    <div>
+                        <span class="text-xl font-bold tracking-tight text-primary-900 block leading-tight">เว็บไซต์ครูอภิวัฒน์</span>
+                        <span class="text-xs text-primary-600 block">คลังความรู้คู่ความสุขยุคดิจิทัล</span>
+                    </div>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden lg:flex items-center space-x-1">
+                    <a href="#home" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-700 hover:text-primary-600 hover:bg-primary-50 transition-all">หน้าแรก</a>
+                    <a href="#about" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-700 hover:text-primary-600 hover:bg-primary-50 transition-all">ประวัติ</a>
+                    <a href="#portfolio" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-700 hover:text-primary-600 hover:bg-primary-50 transition-all">ผลงาน</a>
+                    <a href="#resources" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-700 hover:text-primary-600 hover:bg-primary-50 transition-all">แหล่งเรียนรู้</a>
+                    <a href="#download" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-700 hover:text-primary-600 hover:bg-primary-50 transition-all">ดาวน์โหลด</a>
+                    <a href="#news" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-700 hover:text-primary-600 hover:bg-primary-50 transition-all">ข่าวสาร</a>
+                    <a href="#gallery" class="px-3 py-2 rounded-lg text-sm font-medium text-slate-700 hover:text-primary-600 hover:bg-primary-50 transition-all">คลังภาพ</a>
+                    <a href="#contact" class="ml-4 px-5 py-2.5 rounded-full bg-primary-600 text-white text-sm font-medium hover:bg-primary-700 transition-all shadow-md shadow-primary-200 hover:shadow-lg">ติดต่อครู</a>
+                </nav>
+
+                <!-- Mobile menu button -->
+                <div class="flex lg:hidden">
+                    <button type="button" class="inline-flex items-center justify-center p-2 rounded-lg text-slate-700 hover:text-primary-600 hover:bg-primary-50 focus:outline-none" onclick="toggleMobileMenu()">
+                        <i class="fa-solid fa-bars text-xl" id="menu-icon"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Menu -->
+        <div class="hidden lg:hidden border-t border-slate-100 bg-white" id="mobile-menu">
+            <div class="px-2 pt-2 pb-4 space-y-1">
+                <a href="#home" class="block px-4 py-2 rounded-lg text-base font-medium text-slate-700 hover:bg-primary-50 hover:text-primary-600" onclick="toggleMobileMenu()">หน้าแรก</a>
+                <a href="#about" class="block px-4 py-2 rounded-lg text-base font-medium text-slate-700 hover:bg-primary-50 hover:text-primary-600" onclick="toggleMobileMenu()">ประวัติส่วนตัว</a>
+                <a href="#portfolio" class="block px-4 py-2 rounded-lg text-base font-medium text-slate-700 hover:bg-primary-50 hover:text-primary-600" onclick="toggleMobileMenu()">ผลงานเผยแพร่</a>
+                <a href="#resources" class="block px-4 py-2 rounded-lg text-base font-medium text-slate-700 hover:bg-primary-50 hover:text-primary-600" onclick="toggleMobileMenu()">สื่อ/แหล่งเรียนรู้</a>
+                <a href="#download" class="block px-4 py-2 rounded-lg text-base font-medium text-slate-700 hover:bg-primary-50 hover:text-primary-600" onclick="toggleMobileMenu()">ศูนย์ดาวน์โหลด</a>
+                <a href="#news" class="block px-4 py-2 rounded-lg text-base font-medium text-slate-700 hover:bg-primary-50 hover:text-primary-600" onclick="toggleMobileMenu()">ข่าวสาร&กิจกรรม</a>
+                <a href="#gallery" class="block px-4 py-2 rounded-lg text-base font-medium text-slate-700 hover:bg-primary-50 hover:text-primary-600" onclick="toggleMobileMenu()">คลังภาพกิจกรรม</a>
+                <a href="#contact" class="block px-4 py-3 mt-2 rounded-lg bg-primary-600 text-white text-center font-medium" onclick="toggleMobileMenu()">ติดต่อครูอภิวัฒน์</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- MAIN CONTAINER -->
+    <main class="w-full">
+
+        <!-- HOME SECTION (HERO) -->
+        <section id="home" class="relative pt-10 pb-20 md:py-28 overflow-hidden bg-gradient-hero flex items-center min-h-[calc(100vh-120px)]">
+            <!-- Background Elements -->
+            <div class="absolute top-1/4 right-0 w-96 h-96 bg-primary-200/40 rounded-full blur-3xl pointer-events-none -z-10"></div>
+            <div class="absolute bottom-10 left-10 w-72 h-72 bg-indigo-100/50 rounded-full blur-3xl pointer-events-none -z-10"></div>
+            
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                    
+                    <!-- Text Info Left -->
+                    <div class="lg:col-span-7 space-y-6 md:space-y-8 text-center lg:text-left">
+                        <div class="inline-flex items-center space-x-2 bg-primary-100 text-primary-800 px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium">
+                            <span class="flex h-2 w-2 relative">
+                              <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary-400 opacity-75"></span>
+                              <span class="relative inline-flex rounded-full h-2 w-2 bg-primary-600"></span>
+                            </span>
+                            <span>ยินดีต้อนรับสู่ห้องเรียนคุณภาพยุคใหม่</span>
+                        </div>
+                        
+                        <div class="space-y-4">
+                            <h1 class="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-slate-900 tracking-tight leading-none">
+                                <span class="block text-slate-700 text-2xl sm:text-3xl font-normal mb-2">สวัสดีครับ ผม</span>
+                                <span class="text-gradient">ครูอภิวัฒน์ แก้วดี</span>
+                            </h1>
+                            <p class="text-lg sm:text-xl font-medium text-slate-600">
+                                ตำแหน่ง ครูวิทยฐานะชำนาญการพิเศษ
+                            </p>
+                            <p class="text-sm sm:text-base text-primary-700 font-normal">
+                                <i class="fa-solid fa-school mr-2"></i>โรงเรียนอนุบาลนวัตกรรมและเทคโนโลยีการเรียนรู้
+                            </p>
+                            <p class="text-slate-500 max-w-xl mx-auto lg:mx-0 leading-relaxed text-sm sm:text-base">
+                                "แหล่งรวมข้อมูล ข่าวสาร ผลงาน และสื่อการเรียนรู้แบบเปิดเพื่อความยั่งยืนของเด็กไทย มุ่งเน้นกระบวนการเรียนรู้แบบ Active Learning ผสานเทคโนโลยีดิจิทัลอย่างไร้รอยต่อ"
+                            </p>
+                        </div>
+
+                        <!-- CTA Buttons -->
+                        <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+                            <a href="#portfolio" class="w-full sm:w-auto px-8 py-3.5 rounded-xl bg-primary-600 hover:bg-primary-700 text-white font-medium text-center shadow-lg shadow-primary-200 hover:shadow-xl transition-all hover:-translate-y-0.5">
+                                <i class="fa-solid fa-award mr-2"></i>ดูผลงานครู
+                            </a>
+                            <a href="#download" class="w-full sm:w-auto px-8 py-3.5 rounded-xl bg-white hover:bg-slate-50 text-slate-800 border border-slate-200 font-medium text-center shadow-sm hover:shadow transition-all hover:-translate-y-0.5">
+                                <i class="fa-solid fa-cloud-arrow-down mr-2"></i>ดาวน์โหลดสื่อฟรี
+                            </a>
+                            <a href="#contact" class="w-full sm:w-auto px-8 py-3.5 rounded-xl bg-primary-50 hover:bg-primary-100 text-primary-700 font-medium text-center transition-all hover:-translate-y-0.5">
+                                <i class="fa-solid fa-paper-plane mr-2"></i>ติดต่องาน
+                            </a>
+                        </div>
+
+                        <!-- Animated Stats Mini Block -->
+                        <div class="grid grid-cols-3 gap-4 pt-6 max-w-md mx-auto lg:mx-0 border-t border-slate-100">
+                            <div class="text-center lg:text-left">
+                                <span class="block text-2xl sm:text-3xl font-bold text-primary-600">10+</span>
+                                <span class="text-xs text-slate-500 font-normal">ปีประสบการณ์</span>
+                            </div>
+                            <div class="text-center lg:text-left border-x border-slate-100 px-2">
+                                <span class="block text-2xl sm:text-3xl font-bold text-primary-600">50+</span>
+                                <span class="text-xs text-slate-500 font-normal">สื่อและผลงานวิจัย</span>
+                            </div>
+                            <div class="text-center lg:text-left">
+                                <span class="block text-2xl sm:text-3xl font-bold text-primary-600">3,500+</span>
+                                <span class="text-xs text-slate-500 font-normal">นักเรียนที่ผ่านการอบรม</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Profile Photo Right -->
+                    <div class="lg:col-span-5 relative flex justify-center">
+                        <div class="relative w-72 h-72 sm:w-80 sm:h-80 md:w-96 md:h-96">
+                            <!-- Circular frame layout with elegant design -->
+                            <div class="absolute inset-0 bg-gradient-to-tr from-primary-400 to-indigo-500 rounded-3xl rotate-6 opacity-30 animate-pulse"></div>
+                            <div class="absolute inset-0 bg-primary-600 rounded-3xl -rotate-3 opacity-20"></div>
+                            <div class="absolute inset-2 bg-white rounded-3xl shadow-2xl overflow-hidden flex items-center justify-center">
+                                <!-- Using placeholder vector format for absolute safety of image display -->
+                                <div class="w-full h-full bg-slate-100 relative flex flex-col justify-end items-center">
+                                    <div class="absolute inset-0 flex items-center justify-center">
+                                        <div class="text-center text-slate-300 p-4">
+                                            <i class="fa-solid fa-user-tie text-9xl text-primary-400/60 mb-4"></i>
+                                            <p class="text-slate-400 text-sm">รูปโปรไฟล์ครูอภิวัฒน์</p>
+                                        </div>
+                                    </div>
+                                    <!-- Stylized vector bottom decoration to look realistic -->
+                                    <div class="z-10 bg-primary-950/80 backdrop-blur-sm w-full py-4 text-center text-white border-t border-white/10">
+                                        <p class="text-sm font-semibold">ครูอภิวัฒน์ แก้วดี</p>
+                                        <p class="text-[10px] text-primary-300">"อนาคตที่ดี เริ่มต้นจากการศึกษาที่ใส่ใจ"</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT ME SECTION -->
+        <section id="about" class="py-20 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <!-- Section Title -->
+                <div class="text-center max-w-3xl mx-auto mb-16">
+                    <h2 class="text-xs sm:text-sm font-bold tracking-widest text-primary-600 uppercase mb-2">ABOUT ME</h2>
+                    <p class="text-3xl font-bold text-slate-900 tracking-tight sm:text-4xl">ประวัติและข้อมูลทั่วไป</p>
+                    <div class="h-1.5 w-16 bg-primary-600 rounded-full mx-auto mt-4"></div>
+                </div>
+
+                <!-- Cards Grid Layout -->
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    
+                    <!-- Card 1: ประวัติส่วนตัว -->
+                    <div class="bg-slate-50 p-8 rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition-all hover:-translate-y-1 group">
+                        <div class="w-12 h-12 rounded-xl bg-primary-100 text-primary-600 flex items-center justify-center mb-6 group-hover:bg-primary-600 group-hover:text-white transition-all">
+                            <i class="fa-solid fa-address-card text-xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-4">ประวัติส่วนตัว</h3>
+                        <ul class="space-y-2 text-sm text-slate-600">
+                            <li><strong class="text-slate-900">วันเกิด:</strong> 15 พฤษภาคม 2530</li>
+                            <li><strong class="text-slate-900">ภูมิลำเนา:</strong> จังหวัดเชียงราย</li>
+                            <li><strong class="text-slate-900">คติพจน์:</strong> ความรู้คู่คุณธรรม นำวิถีนวัตกรรม</li>
+                            <li><strong class="text-slate-900">งานอดิเรก:</strong> เขียนโปรแกรม, อ่านหนังสือวิชาการ</li>
+                        </ul>
+                    </div>
+
+                    <!-- Card 2: ประวัติการศึกษา -->
+                    <div class="bg-slate-50 p-8 rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition-all hover:-translate-y-1 group">
+                        <div class="w-12 h-12 rounded-xl bg-primary-100 text-primary-600 flex items-center justify-center mb-6 group-hover:bg-primary-600 group-hover:text-white transition-all">
+                            <i class="fa-solid fa-user-graduate text-xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-4">ประวัติการศึกษา</h3>
+                        <ul class="space-y-4 text-sm text-slate-600">
+                            <li class="relative pl-6 before:absolute before:left-0 before:top-1 before:h-3 before:w-3 before:rounded-full before:bg-primary-400">
+                                <strong class="text-slate-900 block">ศษ.ม. เทคโนโลยีและนวัตกรรมการศึกษา</strong>
+                                <span>มหาวิทยาลัยชั้นนำของรัฐ (พ.ศ. 2558)</span>
+                            </li>
+                            <li class="relative pl-6 before:absolute before:left-0 before:top-1 before:h-3 before:w-3 before:rounded-full before:bg-primary-400">
+                                <strong class="text-slate-900 block">ค.บ. คอมพิวเตอร์ศึกษา (เกียรตินิยมอันดับ 1)</strong>
+                                <span>มหาวิทยาลัยราชภัฏเชียงราย (พ.ศ. 2552)</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Card 3: ประวัติการทำงาน -->
+                    <div class="bg-slate-50 p-8 rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition-all hover:-translate-y-1 group">
+                        <div class="w-12 h-12 rounded-xl bg-primary-100 text-primary-600 flex items-center justify-center mb-6 group-hover:bg-primary-600 group-hover:text-white transition-all">
+                            <i class="fa-solid fa-briefcase text-xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-4">ประวัติการทำงาน</h3>
+                        <ul class="space-y-3 text-sm text-slate-600">
+                            <li><strong class="text-slate-900 block">พ.ศ. 2565 - ปัจจุบัน</strong> ครูชำนาญการพิเศษ โรงเรียนอนุบาลนวัตกรรมฯ</li>
+                            <li><strong class="text-slate-900 block">พ.ศ. 2560 - 2565</strong> ครูชำนาญการ โรงเรียนรัฐบาลสตรีประจำจังหวัด</li>
+                            <li><strong class="text-slate-900 block">พ.ศ. 2553 - 2560</strong> ครูผู้ช่วย - ครู โรงเรียนมัธยมศึกษาในสังกัด สพม.</li>
+                        </ul>
+                    </div>
+
+                    <!-- Card 4: วิชา/รายวิชาที่สอน -->
+                    <div class="bg-slate-50 p-8 rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition-all hover:-translate-y-1 group">
+                        <div class="w-12 h-12 rounded-xl bg-primary-100 text-primary-600 flex items-center justify-center mb-6 group-hover:bg-primary-600 group-hover:text-white transition-all">
+                            <i class="fa-solid fa-book-open text-xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-4">วิชา/รายวิชาที่สอน</h3>
+                        <ul class="space-y-2 text-sm text-slate-600">
+                            <li class="flex items-center"><i class="fa-solid fa-check text-primary-500 mr-2"></i> วิทยาการคำนวณ (ประถมศึกษาปีที่ 4-6)</li>
+                            <li class="flex items-center"><i class="fa-solid fa-check text-primary-500 mr-2"></i> เทคโนโลยีสารสนเทศเพื่อการเรียนรู้</li>
+                            <li class="flex items-center"><i class="fa-solid fa-check text-primary-500 mr-2"></i> รายวิชาเพิ่มเติม: การพัฒนาเกมเพื่อการเรียนรู้</li>
+                            <li class="flex items-center"><i class="fa-solid fa-check text-primary-500 mr-2"></i> ชุมนุมไอทีและนักประดิษฐ์เยาวชน</li>
+                        </ul>
+                    </div>
+
+                    <!-- Card 5: ความเชี่ยวชาญพิเศษ -->
+                    <div class="bg-slate-50 p-8 rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition-all hover:-translate-y-1 group">
+                        <div class="w-12 h-12 rounded-xl bg-primary-100 text-primary-600 flex items-center justify-center mb-6 group-hover:bg-primary-600 group-hover:text-white transition-all">
+                            <i class="fa-solid fa-star text-xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-4">ความเชี่ยวชาญ</h3>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-2.5 py-1 text-xs rounded-full bg-primary-100 text-primary-800 font-medium">Active Learning</span>
+                            <span class="px-2.5 py-1 text-xs rounded-full bg-primary-100 text-primary-800 font-medium">Coding & Robotics</span>
+                            <span class="px-2.5 py-1 text-xs rounded-full bg-primary-100 text-primary-800 font-medium">Google Workplace</span>
+                            <span class="px-2.5 py-1 text-xs rounded-full bg-primary-100 text-primary-800 font-medium">EdTech Development</span>
+                            <span class="px-2.5 py-1 text-xs rounded-full bg-primary-100 text-primary-800 font-medium">Graphic (Canva)</span>
+                        </div>
+                    </div>
+
+                    <!-- Card 6: หน้าที่พิเศษที่ได้รับมอบหมาย -->
+                    <div class="bg-slate-50 p-8 rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition-all hover:-translate-y-1 group">
+                        <div class="w-12 h-12 rounded-xl bg-primary-100 text-primary-600 flex items-center justify-center mb-6 group-hover:bg-primary-600 group-hover:text-white transition-all">
+                            <i class="fa-solid fa-shield-halved text-xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-4">หน้าที่พิเศษ</h3>
+                        <ul class="space-y-2 text-sm text-slate-600">
+                            <li class="flex items-start"><i class="fa-solid fa-circle-dot text-primary-500 mr-2 mt-1.5 text-[6px]"></i> หัวหน้ากลุ่มบริหารงานเทคโนโลยีและสารสนเทศ</li>
+                            <li class="flex items-start"><i class="fa-solid fa-circle-dot text-primary-500 mr-2 mt-1.5 text-[6px]"></i> คณะทำงานด้านความปลอดภัยไซเบอร์ของโรงเรียน</li>
+                            <li class="flex items-start"><i class="fa-solid fa-circle-dot text-primary-500 mr-2 mt-1.5 text-[6px]"></i> คณะกรรมการนิเทศ ติดตาม การเรียนการสอน</li>
+                        </ul>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- PORTFOLIO SECTION -->
+        <section id="portfolio" class="py-20 bg-gradient-premium">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <!-- Section Title -->
+                <div class="text-center max-w-3xl mx-auto mb-16">
+                    <h2 class="text-xs sm:text-sm font-bold tracking-widest text-primary-600 uppercase mb-2">PORTFOLIO</h2>
+                    <p class="text-3xl font-bold text-slate-900 tracking-tight sm:text-4xl">ผลงานและความภาคภูมิใจ</p>
+                    <div class="h-1.5 w-16 bg-primary-600 rounded-full mx-auto mt-4"></div>
+                </div>
+
+                <!-- Grid Portfolio Cards -->
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    
+                    <!-- Port 1: ผลงานด้านการสอน -->
+                    <div class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all hover:-translate-y-1 group">
+                        <div class="h-52 bg-gradient-to-r from-primary-400 to-blue-500 relative flex items-center justify-center overflow-hidden">
+                            <i class="fa-solid fa-book-bookmark text-6xl text-white/50 group-hover:scale-110 transition-transform"></i>
+                            <div class="absolute bottom-4 left-4 bg-primary-900/80 text-white text-xs px-3 py-1 rounded-full backdrop-blur-sm">📚 ด้านการสอน</div>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="font-bold text-lg text-slate-900 mb-2 line-clamp-1">แผนการจัดการเรียนรู้บูรณาการ Active Learning</h3>
+                            <p class="text-sm text-slate-500 line-clamp-2 mb-4">นวัตกรรมการสอนแบบลงมือปฏิบัติเพื่อพัฒนาความคิดสร้างสรรค์สำหรับผู้เรียนประถมศึกษาตอนปลาย</p>
+                            <button onclick="openModal('portfolio1', 'แผนการจัดการเรียนรู้บูรณาการ Active Learning', 'รายละเอียดแผนการจัดการเรียนรู้บูรณาการ Active Learning เป็นแผนที่ออกแบบตามแนวคิดสะเต็มศึกษาและ Coding เพื่อยกระดับคะแนนผลสัมฤทธิ์ของผู้เรียน พร้อมทั้งได้รับรองผลการประเมินวิทยฐานะชำนาญการพิเศษ 100%')" class="text-primary-600 font-medium text-sm hover:text-primary-700 inline-flex items-center">
+                                ดูเพิ่มเติม <i class="fa-solid fa-arrow-right-long ml-2 text-xs"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Port 2: รางวัล -->
+                    <div class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all hover:-translate-y-1 group">
+                        <div class="h-52 bg-gradient-to-r from-amber-400 to-yellow-500 relative flex items-center justify-center overflow-hidden">
+                            <i class="fa-solid fa-trophy text-6xl text-white/50 group-hover:scale-110 transition-transform"></i>
+                            <div class="absolute bottom-4 left-4 bg-yellow-900/80 text-white text-xs px-3 py-1 rounded-full backdrop-blur-sm">🏆 รางวัลทรงเกียรติ</div>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="font-bold text-lg text-slate-900 mb-2 line-clamp-1">รางวัลระดับดีเด่น "OBEC AWARDS" ระดับภาค</h3>
+                            <p class="text-sm text-slate-500 line-clamp-2 mb-4">ครูผู้สอนยอดเยี่ยมระดับชั้นประถมศึกษาตอนปลาย ด้านนวัตกรรมและเทคโนโลยีเพื่อการเรียนการสอน</p>
+                            <button onclick="openModal('portfolio2', 'รางวัลระดับดีเด่น OBEC AWARDS ระดับภาค', 'การได้รับรางวัล OBEC AWARDS ครั้งที่ 11 ประจำปีการศึกษา 2565 ถือเป็นความสำเร็จในการขับเคลื่อนสื่อการเรียนรู้เชิงบูรณาการสู่ระดับประเทศ ซึ่งเป็นแรงกระตุ้นให้นักเรียนเกิดความใส่ใจในการสร้างนวัตกรรม')" class="text-primary-600 font-medium text-sm hover:text-primary-700 inline-flex items-center">
+                                ดูเพิ่มเติม <i class="fa-solid fa-arrow-right-long ml-2 text-xs"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Port 3: นวัตกรรม -->
+                    <div class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all hover:-translate-y-1 group">
+                        <div class="h-52 bg-gradient-to-r from-emerald-400 to-teal-500 relative flex items-center justify-center overflow-hidden">
+                            <i class="fa-solid fa-lightbulb text-6xl text-white/50 group-hover:scale-110 transition-transform"></i>
+                            <div class="absolute bottom-4 left-4 bg-emerald-900/80 text-white text-xs px-3 py-1 rounded-full backdrop-blur-sm">💡 นวัตกรรม</div>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="font-bold text-lg text-slate-900 mb-2 line-clamp-1">บอร์ดนวัตกรรมการเรียนรู้โค้ดดิ้งร่วมกับคลาวด์</h3>
+                            <p class="text-sm text-slate-500 line-clamp-2 mb-4">อุปกรณ์เชื่อมต่อเทคโนโลยี IoT เพื่อพัฒนากระบวนการคิดเป็นระบบและการแก้ปัญหาของนักเรียน</p>
+                            <button onclick="openModal('portfolio3', 'บอร์ดนวัตกรรมการเรียนรู้โค้ดดิ้งร่วมกับคลาวด์', 'บอร์ด KidBright-Cloud Edu เป็นความร่วมมือในการออกแบบบอร์ดพ่วงต่อเพื่อให้โรงเรียนขนาดเล็กสามารถใช้เซ็นเซอร์วัดผลสภาพแวดล้อมจริงเพื่อทำกิจกรรมวิทยาศาสตร์ได้ง่าย')" class="text-primary-600 font-medium text-sm hover:text-primary-700 inline-flex items-center">
+                                ดูเพิ่มเติม <i class="fa-solid fa-arrow-right-long ml-2 text-xs"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Port 4: งานวิจัย -->
+                    <div class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all hover:-translate-y-1 group">
+                        <div class="h-52 bg-gradient-to-r from-purple-400 to-indigo-500 relative flex items-center justify-center overflow-hidden">
+                            <i class="fa-solid fa-microscope text-6xl text-white/50 group-hover:scale-110 transition-transform"></i>
+                            <div class="absolute bottom-4 left-4 bg-purple-900/80 text-white text-xs px-3 py-1 rounded-full backdrop-blur-sm">📖 งานวิจัยในชั้นเรียน</div>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="font-bold text-lg text-slate-900 mb-2 line-clamp-1">ผลการเรียนรู้ผ่านการจัดกิจกรรมกระดานเกมทางปัญญา</h3>
+                            <p class="text-sm text-slate-500 line-clamp-2 mb-4">งานวิจัยในชั้นเรียนเพื่อส่งเสริมประสิทธิภาพการเรียนรู้ด้านคอมพิวเตอร์และอัลกอริทึมพื้นฐาน</p>
+                            <button onclick="openModal('portfolio4', 'งานวิจัยเรื่องกิจกรรมกระดานเกมทางปัญญา', 'บทสรุปงานวิจัยแสดงให้เห็นว่านักเรียนที่เรียนด้วยกระดานเกมมีความสามารถในการเขียนผังงาน (Flowchart) ดีขึ้นกว่าบทเรียนปกติถึง 35% และมีความคิดสร้างสรรค์เชิงตรรกะที่โดดเด่น')" class="text-primary-600 font-medium text-sm hover:text-primary-700 inline-flex items-center">
+                                ดูเพิ่มเติม <i class="fa-solid fa-arrow-right-long ml-2 text-xs"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Port 5: วิดีโอการสอน -->
+                    <div class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all hover:-translate-y-1 group">
+                        <div class="h-52 bg-gradient-to-r from-red-400 to-rose-500 relative flex items-center justify-center overflow-hidden">
+                            <i class="fa-solid fa-circle-play text-6xl text-white/50 group-hover:scale-110 transition-transform"></i>
+                            <div class="absolute bottom-4 left-4 bg-rose-900/80 text-white text-xs px-3 py-1 rounded-full backdrop-blur-sm">🎥 วิดีโอคลิปการสอน</div>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="font-bold text-lg text-slate-900 mb-2 line-clamp-1">คลิปการสอนเพื่อประเมินประเด็นท้าทาย (PA)</h3>
+                            <p class="text-sm text-slate-500 line-clamp-2 mb-4">การบันทึกภาพกระบวนการจัดการเรียนรู้วิชาวิทยาการคำนวณที่ได้รับคำชมเชยจากคณะกรรมการ</p>
+                            <button onclick="openModal('portfolio5', 'คลิปวีดิโอการสอน Active Learning', 'ชุดวิดีโออธิบายการสอน Active Learning ที่สามารถดาวน์โหลดเป็นไกด์ไลน์แนวคิดการเตรียมตัวส่งประเมินวิทยฐานะตามเกณฑ์ วี.21 และ PA แบบกระชับและเข้าใจได้ง่าย')" class="text-primary-600 font-medium text-sm hover:text-primary-700 inline-flex items-center">
+                                ดูเพิ่มเติม <i class="fa-solid fa-arrow-right-long ml-2 text-xs"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Port 6: ภาพกิจกรรม -->
+                    <div class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all hover:-translate-y-1 group">
+                        <div class="h-52 bg-gradient-to-r from-cyan-400 to-blue-500 relative flex items-center justify-center overflow-hidden">
+                            <i class="fa-solid fa-images text-6xl text-white/50 group-hover:scale-110 transition-transform"></i>
+                            <div class="absolute bottom-4 left-4 bg-cyan-900/80 text-white text-xs px-3 py-1 rounded-full backdrop-blur-sm">📷 ภาพกิจกรรม</div>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="font-bold text-lg text-slate-900 mb-2 line-clamp-1">ค่ายวิทยาศาสตร์สร้างสรรค์และนวัตกรชุมชน</h3>
+                            <p class="text-sm text-slate-500 line-clamp-2 mb-4">การเรียนรู้นอกห้องเรียนเพื่อแก้ไขปัญหาขยะและสภาพแวดล้อมภายในชุมชนรอบโรงเรียน</p>
+                            <button onclick="openModal('portfolio6', 'ภาพกิจกรรมค่ายนวัตกรชุมชน', 'ค่ายวิชาการเพื่อฝึกทักษะการทำงานเป็นทีมผ่านโปรเจกต์ Design Thinking ระยะเวลา 3 วัน 2 คืน นักเรียนมีโอกาสจำลองโมเดลเพื่อสิ่งแวดล้อมสำหรับเสนอต่อองค์กรบริหารส่วนตำบล')" class="text-primary-600 font-medium text-sm hover:text-primary-700 inline-flex items-center">
+                                ดูเพิ่มเติม <i class="fa-solid fa-arrow-right-long ml-2 text-xs"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- LEARNING RESOURCES -->
+        <section id="resources" class="py-20 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <!-- Section Title -->
+                <div class="text-center max-w-3xl mx-auto mb-16">
+                    <h2 class="text-xs sm:text-sm font-bold tracking-widest text-primary-600 uppercase mb-2">LEARNING RESOURCES</h2>
+                    <p class="text-3xl font-bold text-slate-900 tracking-tight sm:text-4xl">แหล่งเรียนรู้และคลังดิจิทัล</p>
+                    <div class="h-1.5 w-16 bg-primary-600 rounded-full mx-auto mt-4"></div>
+                </div>
+
+                <!-- Resources Layout Grid -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                    
+                    <!-- Platform 1 -->
+                    <div class="border border-slate-100 bg-slate-50 p-6 rounded-2xl flex flex-col justify-between hover:shadow-md hover:bg-white transition-all">
+                        <div>
+                            <div class="text-3xl text-emerald-600 mb-4"><i class="fa-brands fa-google-drive"></i></div>
+                            <h4 class="font-bold text-base text-slate-900 mb-1">Google Classroom</h4>
+                            <p class="text-xs text-slate-500 mb-4">เข้าเรียนผ่านชั้นเรียนดิจิทัล รวมเอกสารแบบทดสอบออนไลน์</p>
+                        </div>
+                        <a href="#contact" class="w-full text-center bg-slate-200 hover:bg-primary-600 hover:text-white text-slate-700 py-2 rounded-xl text-xs font-semibold transition-all">
+                            ขอรหัสเข้าห้องเรียน <i class="fa-solid fa-chevron-right ml-1 text-[8px]"></i>
+                        </a>
+                    </div>
+
+                    <!-- Platform 2 -->
+                    <div class="border border-slate-100 bg-slate-50 p-6 rounded-2xl flex flex-col justify-between hover:shadow-md hover:bg-white transition-all">
+                        <div>
+                            <div class="text-3xl text-blue-500 mb-4"><i class="fa-solid fa-globe"></i></div>
+                            <h4 class="font-bold text-base text-slate-900 mb-1">Google Sites</h4>
+                            <p class="text-xs text-slate-500 mb-4">เว็บไซต์รายวิชาอย่างเป็นทางการ บทเรียน บทความฉบับย่อ</p>
+                        </div>
+                        <button onclick="openResourceModal('Google Sites สำหรับครูอภิวัฒน์', 'https://sites.google.com/example-teacher')" class="w-full text-center bg-slate-200 hover:bg-primary-600 hover:text-white text-slate-700 py-2 rounded-xl text-xs font-semibold transition-all">
+                            เข้าสู่เว็บไซต์วิชา <i class="fa-solid fa-external-link ml-1 text-[8px]"></i>
+                        </button>
+                    </div>
+
+                    <!-- Platform 3 -->
+                    <div class="border border-slate-100 bg-slate-50 p-6 rounded-2xl flex flex-col justify-between hover:shadow-md hover:bg-white transition-all">
+                        <div>
+                            <div class="text-3xl text-cyan-500 mb-4"><i class="fa-solid fa-palette"></i></div>
+                            <h4 class="font-bold text-base text-slate-900 mb-1">Canva for Education</h4>
+                            <p class="text-xs text-slate-500 mb-4">เทมเพลตนำเสนอ แผ่นพับ ใบงาน สวยงามมีสไตล์</p>
+                        </div>
+                        <button onclick="openResourceModal('Canva templates โดยครูอภิวัฒน์', 'https://www.canva.com/brand/join-edu')" class="w-full text-center bg-slate-200 hover:bg-primary-600 hover:text-white text-slate-700 py-2 rounded-xl text-xs font-semibold transition-all">
+                            ดูเทมเพลตแจกฟรี <i class="fa-solid fa-external-link ml-1 text-[8px]"></i>
+                        </button>
+                    </div>
+
+                    <!-- Platform 4 -->
+                    <div class="border border-slate-100 bg-slate-50 p-6 rounded-2xl flex flex-col justify-between hover:shadow-md hover:bg-white transition-all">
+                        <div>
+                            <div class="text-3xl text-orange-500 mb-4"><i class="fa-regular fa-file-powerpoint"></i></div>
+                            <h4 class="font-bold text-base text-slate-900 mb-1">PowerPoint คลังสไลด์</h4>
+                            <p class="text-xs text-slate-500 mb-4">สไลด์ประกอบการบรรยายสรุป เข้าใจง่าย สไตล์พรีเมียม</p>
+                        </div>
+                        <a href="#download" class="w-full text-center bg-slate-200 hover:bg-primary-600 hover:text-white text-slate-700 py-2 rounded-xl text-xs font-semibold transition-all">
+                            ดาวน์โหลดสไลด์ <i class="fa-solid fa-chevron-right ml-1 text-[8px]"></i>
+                        </a>
+                    </div>
+
+                </div>
+
+                <!-- Sub categories list -->
+                <div class="mt-12 bg-primary-50 rounded-2xl p-6 sm:p-8 border border-primary-100">
+                    <h4 class="font-bold text-slate-900 text-lg mb-6 flex items-center">
+                        <i class="fa-solid fa-folder-open text-primary-600 mr-2"></i> สื่ออื่นๆ แยกตามประเภทการเรียนรู้
+                    </h4>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                        <div class="bg-white p-4 rounded-xl flex items-center space-x-3 shadow-sm hover:shadow transition-all">
+                            <span class="w-10 h-10 rounded-lg bg-orange-100 text-orange-600 flex items-center justify-center font-bold text-lg"><i class="fa-solid fa-file-lines"></i></span>
+                            <div>
+                                <span class="font-bold text-slate-900 block text-sm">เอกสารประกอบเรียน</span>
+                                <a href="#download" class="text-xs text-primary-600 hover:underline">ดาวน์โหลด 12 ไฟล์</a>
+                            </div>
+                        </div>
+                        <div class="bg-white p-4 rounded-xl flex items-center space-x-3 shadow-sm hover:shadow transition-all">
+                            <span class="w-10 h-10 rounded-lg bg-sky-100 text-sky-600 flex items-center justify-center font-bold text-lg"><i class="fa-solid fa-pen-clip"></i></span>
+                            <div>
+                                <span class="font-bold text-slate-900 block text-sm">แบบฝึกหัดแสนสนุก</span>
+                                <a href="#download" class="text-xs text-primary-600 hover:underline">ดาวน์โหลด 8 ชุด</a>
+                            </div>
+                        </div>
+                        <div class="bg-white p-4 rounded-xl flex items-center space-x-3 shadow-sm hover:shadow transition-all">
+                            <span class="w-10 h-10 rounded-lg bg-indigo-100 text-indigo-600 flex items-center justify-center font-bold text-lg"><i class="fa-solid fa-clipboard-question"></i></span>
+                            <div>
+                                <span class="font-bold text-slate-900 block text-sm">ใบงาน Active Learning</span>
+                                <a href="#download" class="text-xs text-primary-600 hover:underline">ดาวน์โหลด 15 ชิ้น</a>
+                            </div>
+                        </div>
+                        <div class="bg-white p-4 rounded-xl flex items-center space-x-3 shadow-sm hover:shadow transition-all">
+                            <span class="w-10 h-10 rounded-lg bg-purple-100 text-purple-600 flex items-center justify-center font-bold text-lg"><i class="fa-solid fa-feather"></i></span>
+                            <div>
+                                <span class="font-bold text-slate-900 block text-sm">แบบทดสอบประจำบท</span>
+                                <a href="#download" class="text-xs text-primary-600 hover:underline">ทำข้อสอบออนไลน์</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- DOWNLOAD CENTER -->
+        <section id="download" class="py-20 bg-slate-50 border-t border-b border-slate-100">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <!-- Section Title -->
+                <div class="text-center max-w-3xl mx-auto mb-16">
+                    <h2 class="text-xs sm:text-sm font-bold tracking-widest text-primary-600 uppercase mb-2">DOWNLOADS</h2>
+                    <p class="text-3xl font-bold text-slate-900 tracking-tight sm:text-4xl">ศูนย์ดาวน์โหลดทรัพยากรฟรี</p>
+                    <div class="h-1.5 w-16 bg-primary-600 rounded-full mx-auto mt-4"></div>
+                </div>
+
+                <!-- Download Card Grids -->
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    
+                    <!-- Doc Category 1 -->
+                    <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between mb-4">
+                                <span class="p-3 bg-red-100 text-red-600 rounded-xl"><i class="fa-regular fa-file-pdf text-xl"></i></span>
+                                <span class="text-[10px] uppercase font-bold text-slate-400 bg-slate-100 px-2.5 py-1 rounded">เอกสารทางการ</span>
+                            </div>
+                            <h4 class="font-bold text-slate-900 text-lg mb-2">กลุ่มเอกสารธุรการและข้อตกลง (PA)</h4>
+                            <p class="text-xs text-slate-500 mb-6">ไฟล์ PDF และ DOCX บันทึกข้อตกลงพิจารณาเงินเดือนและแบบประเมินผลการพัฒนางานตามมาตรฐาน</p>
+                        </div>
+                        <div class="space-y-2">
+                            <button onclick="triggerDownload('ข้อตกลง PA ปีงบประมาณ 2568.docx')" class="w-full flex items-center justify-between p-3 rounded-xl bg-slate-50 hover:bg-primary-50 hover:text-primary-600 text-sm text-slate-700 transition-all font-medium">
+                                <span><i class="fa-solid fa-file-word mr-2 text-blue-500"></i>ข้อตกลง PA 2568.docx</span>
+                                <i class="fa-solid fa-arrow-down-to-line"></i>
+                            </button>
+                            <button onclick="triggerDownload('แบบฟอร์มประเมินผลงาน.pdf')" class="w-full flex items-center justify-between p-3 rounded-xl bg-slate-50 hover:bg-primary-50 hover:text-primary-600 text-sm text-slate-700 transition-all font-medium">
+                                <span><i class="fa-solid fa-file-pdf mr-2 text-red-500"></i>แบบประเมินตนเอง.pdf</span>
+                                <i class="fa-solid fa-arrow-down-to-line"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Doc Category 2 -->
+                    <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between mb-4">
+                                <span class="p-3 bg-primary-100 text-primary-600 rounded-xl"><i class="fa-solid fa-laptop-code text-xl"></i></span>
+                                <span class="text-[10px] uppercase font-bold text-slate-400 bg-slate-100 px-2.5 py-1 rounded">สื่อการสอน</span>
+                            </div>
+                            <h4 class="font-bold text-slate-900 text-lg mb-2">แผนการสอนและสื่อประกอบการสอน</h4>
+                            <p class="text-xs text-slate-500 mb-6">สื่อประกอบการสอนสไลด์และแผนวิชาคอมพิวเตอร์และเทคโนโลยีชั้นประถมศึกษาและมัธยมศึกษาตอนต้น</p>
+                        </div>
+                        <div class="space-y-2">
+                            <button onclick="triggerDownload('แผนวิชาวิทยาการคำนวณ ป.5.zip')" class="w-full flex items-center justify-between p-3 rounded-xl bg-slate-50 hover:bg-primary-50 hover:text-primary-600 text-sm text-slate-700 transition-all font-medium">
+                                <span><i class="fa-solid fa-file-zipper mr-2 text-amber-500"></i>แผนวิทยาการคำนวณ ป.5.zip</span>
+                                <i class="fa-solid fa-arrow-down-to-line"></i>
+                            </button>
+                            <button onclick="triggerDownload('บทเรียนเชิงโต้ตอบ Scratch.pptx')" class="w-full flex items-center justify-between p-3 rounded-xl bg-slate-50 hover:bg-primary-50 hover:text-primary-600 text-sm text-slate-700 transition-all font-medium">
+                                <span><i class="fa-solid fa-file-powerpoint mr-2 text-orange-500"></i>สื่อเรียน Scratch.pptx</span>
+                                <i class="fa-solid fa-arrow-down-to-line"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Doc Category 3 -->
+                    <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between mb-4">
+                                <span class="p-3 bg-purple-100 text-purple-600 rounded-xl"><i class="fa-regular fa-image text-xl"></i></span>
+                                <span class="text-[10px] uppercase font-bold text-slate-400 bg-slate-100 px-2.5 py-1 rounded">อินโฟกราฟิก</span>
+                            </div>
+                            <h4 class="font-bold text-slate-900 text-lg mb-2">ใบงานสรุปย่อและ Infographics</h4>
+                            <p class="text-xs text-slate-500 mb-6">ใบงานสรุปเนื้อหาความรู้เชิงรูปภาพ เข้าใจกระชับ ปรินต์แจกผู้เรียนหรือติดกระดานประชาสัมพันธ์</p>
+                        </div>
+                        <div class="space-y-2">
+                            <button onclick="triggerDownload('สรุปความรู้ Cyber Security.png')" class="w-full flex items-center justify-between p-3 rounded-xl bg-slate-50 hover:bg-primary-50 hover:text-primary-600 text-sm text-slate-700 transition-all font-medium">
+                                <span><i class="fa-solid fa-image mr-2 text-purple-500"></i>ความปลอดภัยออนไลน์.png</span>
+                                <i class="fa-solid fa-arrow-down-to-line"></i>
+                            </button>
+                            <button onclick="triggerDownload('วิถีนวัตกรเยาวชน 101.pdf')" class="w-full flex items-center justify-between p-3 rounded-xl bg-slate-50 hover:bg-primary-50 hover:text-primary-600 text-sm text-slate-700 transition-all font-medium">
+                                <span><i class="fa-solid fa-file-pdf mr-2 text-red-500"></i>วิถีนวัตกรเยาวชน 101.pdf</span>
+                                <i class="fa-solid fa-arrow-down-to-line"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- NEWS & EVENTS SECTION -->
+        <section id="news" class="py-20 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <!-- Section Title -->
+                <div class="text-center max-w-3xl mx-auto mb-16">
+                    <h2 class="text-xs sm:text-sm font-bold tracking-widest text-primary-600 uppercase mb-2">NEWS & EVENTS</h2>
+                    <p class="text-3xl font-bold text-slate-900 tracking-tight sm:text-4xl">ข่าวสารความเคลื่อนไหวและกิจกรรม</p>
+                    <div class="h-1.5 w-16 bg-primary-600 rounded-full mx-auto mt-4"></div>
+                </div>
+
+                <!-- Timeline Horizontal / Vertical Modern Grid -->
+                <div class="relative border-l-2 border-primary-100 ml-4 md:ml-32 space-y-12">
+                    
+                    <!-- News item 1 -->
+                    <div class="relative">
+                        <!-- Dot on timeline -->
+                        <div class="absolute -left-[11px] top-1.5 bg-primary-600 h-5 w-5 rounded-full border-4 border-white shadow-sm"></div>
+                        <!-- Date Left (Desktop only) -->
+                        <div class="hidden md:block absolute -left-28 top-1 text-right w-24">
+                            <span class="block text-sm font-bold text-primary-600">5 ก.ค. 2569</span>
+                            <span class="text-xs text-slate-400">ข่าวประชาสัมพันธ์</span>
+                        </div>
+                        <!-- Content Box Right -->
+                        <div class="ml-6 md:ml-12 bg-slate-50 p-6 rounded-2xl border border-slate-100 hover:shadow-md transition-all">
+                            <span class="inline-block md:hidden text-xs font-bold text-primary-600 mb-2">5 ก.ค. 2569 | ข่าวประชาสัมพันธ์</span>
+                            <h4 class="font-bold text-slate-900 text-lg mb-2">เปิดลงทะเบียนร่วมค่ายเรียนรู้ Coding และโรบอติกส์ต้อนรับเทอมใหม่</h4>
+                            <p class="text-sm text-slate-500 mb-4">กิจกรรมสนุกสำหรับนักเรียนที่สนใจพัฒนาโปรแกรมควบคุมหุ่นยนต์อัจฉริยะแบบพื้นฐาน ได้ลองเล่นและเข้าใจการสั่งงานเชิงตรรกะเบื้องต้นโดยใช้อุปกรณ์จริง</p>
+                            <button onclick="openModal('news1', 'กิจกรรมอบรมหุ่นยนต์', 'เปิดเรียนรู้ค่ายส่งเสริมการคิดประยุกต์ใช้ อบรมฟรีไม่มีค่าใช้จ่าย ผู้เรียนจะได้ใบประกาศนียบัตรเมื่อจบคอร์ส')" class="text-xs font-semibold text-primary-600 hover:text-primary-700">อ่านเพิ่มเติม...</button>
+                        </div>
+                    </div>
+
+                    <!-- News item 2 -->
+                    <div class="relative">
+                        <!-- Dot on timeline -->
+                        <div class="absolute -left-[11px] top-1.5 bg-indigo-500 h-5 w-5 rounded-full border-4 border-white shadow-sm"></div>
+                        <!-- Date Left -->
+                        <div class="hidden md:block absolute -left-28 top-1 text-right w-24">
+                            <span class="block text-sm font-bold text-indigo-600">20 มิ.ย. 2569</span>
+                            <span class="text-xs text-slate-400">อบรม/เวิร์กชอป</span>
+                        </div>
+                        <!-- Content Box Right -->
+                        <div class="ml-6 md:ml-12 bg-slate-50 p-6 rounded-2xl border border-slate-100 hover:shadow-md transition-all">
+                            <span class="inline-block md:hidden text-xs font-bold text-indigo-600 mb-2">20 มิ.ย. 2569 | อบรม/เวิร์กชอป</span>
+                            <h4 class="font-bold text-slate-900 text-lg mb-2">ครูอภิวัฒน์ ได้รับเชิญวิทยากรบรรยายงาน EdTech ณ มหาวิทยาลัยเครือข่าย</h4>
+                            <p class="text-sm text-slate-500 mb-4">การแลกเปลี่ยนเรียนรู้วิทยฐานะแนวใหม่และกระบวนการนำเอา AI Assistant มาปรับประยุกต์ในการเตรียมเนื้อหาและช่วยตรวจการบ้านวิชาเขียนโปรแกรมขั้นต้น</p>
+                            <button onclick="openModal('news2', 'ครูอภิวัฒน์ เป็นวิทยากรบรรยาย', 'การแชร์ประสบการณ์ผู้เข้าฟังสัมมนากว่า 300 ท่าน มุ่งสร้างกรอบความคิดแนวใหม่แก่ครูและบุคลากรทางการศึกษาสู่การเข้าถึง AI อย่างทรงคุณค่า')" class="text-xs font-semibold text-indigo-600 hover:text-indigo-700">อ่านเพิ่มเติม...</button>
+                        </div>
+                    </div>
+
+                    <!-- News item 3 -->
+                    <div class="relative">
+                        <!-- Dot on timeline -->
+                        <div class="absolute -left-[11px] top-1.5 bg-emerald-500 h-5 w-5 rounded-full border-4 border-white shadow-sm"></div>
+                        <!-- Date Left -->
+                        <div class="hidden md:block absolute -left-28 top-1 text-right w-24">
+                            <span class="block text-sm font-bold text-emerald-600">12 พ.ค. 2569</span>
+                            <span class="text-xs text-slate-400">การแข่งขัน</span>
+                        </div>
+                        <!-- Content Box Right -->
+                        <div class="ml-6 md:ml-12 bg-slate-50 p-6 rounded-2xl border border-slate-100 hover:shadow-md transition-all">
+                            <span class="inline-block md:hidden text-xs font-bold text-emerald-600 mb-2">12 พ.ค. 2569 | การแข่งขัน</span>
+                            <h4 class="font-bold text-slate-900 text-lg mb-2">ขอแสดงความยินดีกับทีมคอมพิวเตอร์ที่คว้าแชมป์การแข่งระดับจังหวัด</h4>
+                            <p class="text-sm text-slate-500 mb-4">ทีมนักเรียนตัวแทนภายใต้การดูแลและฝึกสอนของครูอภิวัฒน์ แก้วดี สามารถคว้าเหรียญทองชนะเลิศอันดับหนึ่งในการสร้างเกมสร้างสรรค์จาก Scratch</p>
+                            <button onclick="openModal('news3', 'นักเรียนคว้ารางวัลชนะเลิศ', 'ร่วมส่งกำลังใจให้กับทีมเด็กๆ ในการก้าวสู่รอบระดับประเทศต่อไป การพรีเซนต์ของเด็กๆ แสดงให้เห็นกระบวนการคิดวิเคราะห์แก้ไขสถานการณ์แบบยอดเยี่ยม')" class="text-xs font-semibold text-emerald-600 hover:text-emerald-700">อ่านเพิ่มเติม...</button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- GALLERY SECTION -->
+        <section id="gallery" class="py-20 bg-gradient-premium">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <!-- Section Title -->
+                <div class="text-center max-w-3xl mx-auto mb-12">
+                    <h2 class="text-xs sm:text-sm font-bold tracking-widest text-primary-600 uppercase mb-2">GALLERY</h2>
+                    <p class="text-3xl font-bold text-slate-900 tracking-tight sm:text-4xl">คลังรูปภาพกิจกรรมและการสอน</p>
+                    <div class="h-1.5 w-16 bg-primary-600 rounded-full mx-auto mt-4"></div>
+                </div>
+
+                <!-- Gallery Interactive Filter Buttons -->
+                <div class="flex flex-wrap justify-center gap-2 mb-10">
+                    <button onclick="filterGallery('all')" id="btn-all" class="filter-btn px-5 py-2 text-xs sm:text-sm rounded-full bg-primary-600 text-white font-medium shadow-sm transition-all">ทั้งหมด</button>
+                    <button onclick="filterGallery('teaching')" id="btn-teaching" class="filter-btn px-5 py-2 text-xs sm:text-sm rounded-full bg-white text-slate-600 hover:bg-slate-100 font-medium border border-slate-200 transition-all">กิจกรรมการเรียนการสอน</button>
+                    <button onclick="filterGallery('awards')" id="btn-awards" class="filter-btn px-5 py-2 text-xs sm:text-sm rounded-full bg-white text-slate-600 hover:bg-slate-100 font-medium border border-slate-200 transition-all">การรับรางวัล/ความภาคภูมิใจ</button>
+                    <button onclick="filterGallery('community')" id="btn-community" class="filter-btn px-5 py-2 text-xs sm:text-sm rounded-full bg-white text-slate-600 hover:bg-slate-100 font-medium border border-slate-200 transition-all">บริการชุมชน/จิตอาสา</button>
+                </div>
+
+                <!-- Responsive Masonry Grid -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6" id="gallery-grid">
+                    
+                    <!-- Img 1 -->
+                    <div class="gallery-item teaching bg-white p-3 rounded-2xl shadow-sm hover:shadow-md transition-all overflow-hidden group">
+                        <div class="h-48 rounded-xl bg-slate-100 overflow-hidden relative flex items-center justify-center">
+                            <i class="fa-solid fa-chalkboard-user text-5xl text-primary-300 group-hover:scale-110 transition-transform"></i>
+                            <div class="absolute inset-0 bg-primary-950/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center text-white">
+                                <span class="text-xs bg-black/60 px-3 py-1 rounded-full"><i class="fa-solid fa-search-plus"></i> คลิกขยายรูป</span>
+                            </div>
+                        </div>
+                        <div class="pt-3">
+                            <span class="text-[10px] uppercase font-bold text-primary-600 bg-primary-50 px-2.5 py-0.5 rounded">การเรียนการสอน</span>
+                            <h5 class="font-bold text-slate-900 text-sm mt-1">ชั่วโมงสร้างสรรค์ไอเดียเทคโนโลยีประยุกต์</h5>
+                        </div>
+                    </div>
+
+                    <!-- Img 2 -->
+                    <div class="gallery-item awards bg-white p-3 rounded-2xl shadow-sm hover:shadow-md transition-all overflow-hidden group">
+                        <div class="h-48 rounded-xl bg-slate-100 overflow-hidden relative flex items-center justify-center">
+                            <i class="fa-solid fa-medal text-5xl text-yellow-500/80 group-hover:scale-110 transition-transform"></i>
+                            <div class="absolute inset-0 bg-primary-950/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center text-white">
+                                <span class="text-xs bg-black/60 px-3 py-1 rounded-full"><i class="fa-solid fa-search-plus"></i> คลิกขยายรูป</span>
+                            </div>
+                        </div>
+                        <div class="pt-3">
+                            <span class="text-[10px] uppercase font-bold text-amber-600 bg-amber-50 px-2.5 py-0.5 rounded">รางวัล/ความภูมิใจ</span>
+                            <h5 class="font-bold text-slate-900 text-sm mt-1">รับพระราชทานโล่รางวัลครูผู้สร้างผลงานดีเด่น</h5>
+                        </div>
+                    </div>
+
+                    <!-- Img 3 -->
+                    <div class="gallery-item community bg-white p-3 rounded-2xl shadow-sm hover:shadow-md transition-all overflow-hidden group">
+                        <div class="h-48 rounded-xl bg-slate-100 overflow-hidden relative flex items-center justify-center">
+                            <i class="fa-solid fa-handshake-angle text-5xl text-emerald-400 group-hover:scale-110 transition-transform"></i>
+                            <div class="absolute inset-0 bg-primary-950/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center text-white">
+                                <span class="text-xs bg-black/60 px-3 py-1 rounded-full"><i class="fa-solid fa-search-plus"></i> คลิกขยายรูป</span>
+                            </div>
+                        </div>
+                        <div class="pt-3">
+                            <span class="text-[10px] uppercase font-bold text-emerald-600 bg-emerald-50 px-2.5 py-0.5 rounded">บริการชุมชน</span>
+                            <h5 class="font-bold text-slate-900 text-sm mt-1">ค่ายจิตอาสาพาน้องซ่อมคอมพิวเตอร์ในชนบท</h5>
+                        </div>
+                    </div>
+
+                    <!-- Img 4 -->
+                    <div class="gallery-item teaching bg-white p-3 rounded-2xl shadow-sm hover:shadow-md transition-all overflow-hidden group">
+                        <div class="h-48 rounded-xl bg-slate-100 overflow-hidden relative flex items-center justify-center">
+                            <i class="fa-solid fa-desktop text-5xl text-primary-300 group-hover:scale-110 transition-transform"></i>
+                            <div class="absolute inset-0 bg-primary-950/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center text-white">
+                                <span class="text-xs bg-black/60 px-3 py-1 rounded-full"><i class="fa-solid fa-search-plus"></i> คลิกขยายรูป</span>
+                            </div>
+                        </div>
+                        <div class="pt-3">
+                            <span class="text-[10px] uppercase font-bold text-primary-600 bg-primary-50 px-2.5 py-0.5 rounded">การเรียนการสอน</span>
+                            <h5 class="font-bold text-slate-900 text-sm mt-1">ปฏิบัติจริง ณ ห้องแล็บสารสนเทศโรงเรียน</h5>
+                        </div>
+                    </div>
+
+                    <!-- Img 5 -->
+                    <div class="gallery-item awards bg-white p-3 rounded-2xl shadow-sm hover:shadow-md transition-all overflow-hidden group">
+                        <div class="h-48 rounded-xl bg-slate-100 overflow-hidden relative flex items-center justify-center">
+                            <i class="fa-solid fa-award text-5xl text-yellow-500/80 group-hover:scale-110 transition-transform"></i>
+                            <div class="absolute inset-0 bg-primary-950/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center text-white">
+                                <span class="text-xs bg-black/60 px-3 py-1 rounded-full"><i class="fa-solid fa-search-plus"></i> คลิกขยายรูป</span>
+                            </div>
+                        </div>
+                        <div class="pt-3">
+                            <span class="text-[10px] uppercase font-bold text-amber-600 bg-amber-50 px-2.5 py-0.5 rounded">รางวัล/ความภูมิใจ</span>
+                            <h5 class="font-bold text-slate-900 text-sm mt-1">ครูที่ปรึกษาโครงงานไอทีดีเด่นประจำปีการศึกษา</h5>
+                        </div>
+                    </div>
+
+                    <!-- Img 6 -->
+                    <div class="gallery-item community bg-white p-3 rounded-2xl shadow-sm hover:shadow-md transition-all overflow-hidden group">
+                        <div class="h-48 rounded-xl bg-slate-100 overflow-hidden relative flex items-center justify-center">
+                            <i class="fa-solid fa-people-roof text-5xl text-emerald-400 group-hover:scale-110 transition-transform"></i>
+                            <div class="absolute inset-0 bg-primary-950/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center text-white">
+                                <span class="text-xs bg-black/60 px-3 py-1 rounded-full"><i class="fa-solid fa-search-plus"></i> คลิกขยายรูป</span>
+                            </div>
+                        </div>
+                        <div class="pt-3">
+                            <span class="text-[10px] uppercase font-bold text-emerald-600 bg-emerald-50 px-2.5 py-0.5 rounded">บริการชุมชน</span>
+                            <h5 class="font-bold text-slate-900 text-sm mt-1">วิทยากรท้องถิ่นสอนชุมชนเรื่องแอปมือถือเพื่อค้าขาย</h5>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section id="contact" class="py-20 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <!-- Section Title -->
+                <div class="text-center max-w-3xl mx-auto mb-16">
+                    <h2 class="text-xs sm:text-sm font-bold tracking-widest text-primary-600 uppercase mb-2">CONTACT ME</h2>
+                    <p class="text-3xl font-bold text-slate-900 tracking-tight sm:text-4xl">ช่องทางการติดต่อและการส่งข้อความ</p>
+                    <div class="h-1.5 w-16 bg-primary-600 rounded-full mx-auto mt-4"></div>
+                </div>
+
+                <!-- Grid Left/Right Info and Form -->
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+                    
+                    <!-- Left: Profile and Social Contacts -->
+                    <div class="lg:col-span-5 space-y-6">
+                        <div class="bg-slate-50 p-6 sm:p-8 rounded-2xl border border-slate-100 shadow-sm">
+                            <div class="flex items-center space-x-4 mb-6">
+                                <div class="w-16 h-16 rounded-full bg-primary-600 flex items-center justify-center text-white text-3xl shadow">
+                                    <i class="fa-solid fa-user-tie"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-lg text-slate-900">ครูอภิวัฒน์ แก้วดี</h4>
+                                    <p class="text-xs text-slate-500">ครูวิทยฐานะชำนาญการพิเศษ (เทคโนโลยี)</p>
+                                </div>
+                            </div>
+
+                            <p class="text-xs text-slate-500 mb-6">ท่านสามารถติดต่อสอบถาม ยืมคลังสื่อ หรือขอคำแนะนำวิทยฐานะได้ผ่านช่องทางอย่างเป็นทางการด้านล่างนี้</p>
+
+                            <!-- Contacts list -->
+                            <div class="space-y-4">
+                                <div class="flex items-start space-x-3 text-sm text-slate-600">
+                                    <span class="text-primary-600 mt-0.5"><i class="fa-solid fa-phone"></i></span>
+                                    <div>
+                                        <span class="font-semibold text-slate-900 block">เบอร์โทรศัพท์:</span>
+                                        <span>089-XXX-XXXX</span>
+                                    </div>
+                                </div>
+                                <div class="flex items-start space-x-3 text-sm text-slate-600">
+                                    <span class="text-primary-600 mt-0.5"><i class="fa-solid fa-envelope"></i></span>
+                                    <div>
+                                        <span class="font-semibold text-slate-900 block">อีเมลส่วนตัว:</span>
+                                        <span>apiwat.k@example.mail</span>
+                                    </div>
+                                </div>
+                                <div class="flex items-start space-x-3 text-sm text-slate-600">
+                                    <span class="text-primary-600 mt-0.5"><i class="fa-solid fa-school"></i></span>
+                                    <div>
+                                        <span class="font-semibold text-slate-900 block">โรงเรียนปลายทาง:</span>
+                                        <span>โรงเรียนอนุบาลนวัตกรรมฯ ต.เวียง อ.เมือง จ.เชียงราย</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Social Links Row -->
+                            <div class="mt-8 pt-6 border-t border-slate-200/60 flex items-center gap-3">
+                                <a href="https://facebook.com" target="_blank" class="w-10 h-10 rounded-full bg-blue-100 hover:bg-blue-600 hover:text-white text-blue-600 flex items-center justify-center transition-all">
+                                    <i class="fa-brands fa-facebook-f text-sm"></i>
+                                </a>
+                                <a href="https://line.me" target="_blank" class="w-10 h-10 rounded-full bg-emerald-100 hover:bg-emerald-600 hover:text-white text-emerald-600 flex items-center justify-center transition-all">
+                                    <i class="fa-brands fa-line text-sm"></i>
+                                </a>
+                                <a href="https://youtube.com" target="_blank" class="w-10 h-10 rounded-full bg-red-100 hover:bg-red-600 hover:text-white text-red-600 flex items-center justify-center transition-all">
+                                    <i class="fa-brands fa-youtube text-sm"></i>
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Mini map frame for beautiful layout -->
+                        <div class="bg-slate-50 p-4 rounded-2xl border border-slate-100 shadow-sm overflow-hidden h-44 flex flex-col justify-between">
+                            <span class="text-xs font-semibold text-slate-500"><i class="fa-solid fa-map-location-dot mr-2"></i> แผนที่ตั้งโรงเรียน</span>
+                            <div class="h-28 bg-slate-200 rounded-lg overflow-hidden flex items-center justify-center relative">
+                                <i class="fa-solid fa-location-dot text-4xl text-red-500 absolute z-10 animate-bounce"></i>
+                                <div class="w-full h-full bg-blue-50/50 flex flex-col items-center justify-center text-center p-3 text-slate-400">
+                                    <span class="text-xs font-bold text-slate-600">โรงเรียนอนุบาลนวัตกรรม</span>
+                                    <span class="text-[10px]">ต.เวียง อ.เมือง จ.เชียงราย 57000</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right: Contact Form -->
+                    <div class="lg:col-span-7 bg-slate-50 p-6 sm:p-8 rounded-2xl border border-slate-100 shadow-sm">
+                        <h4 class="font-bold text-lg text-slate-900 mb-6 flex items-center">
+                            <i class="fa-solid fa-paper-plane text-primary-600 mr-2"></i> ส่งคำถามหรือฝากข้อความไว้
+                        </h4>
+
+                        <!-- Feedback Alert Box -->
+                        <div id="contact-feedback" class="hidden mb-6 p-4 rounded-xl text-sm font-medium"></div>
+
+                        <form id="contactForm" onsubmit="handleFormSubmit(event)" class="space-y-4">
+                            <div>
+                                <label for="name" class="block text-xs font-bold text-slate-700 uppercase mb-1">ชื่อ-นามสกุล ของท่าน</label>
+                                <input type="text" id="name" required class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-primary-500/20 focus:border-primary-500 text-sm bg-white transition-all" placeholder="กรุณากรอกชื่อจริง">
+                            </div>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label for="email" class="block text-xs font-bold text-slate-700 uppercase mb-1">อีเมลติดต่อกลับ</label>
+                                    <input type="email" id="email" required class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-primary-500/20 focus:border-primary-500 text-sm bg-white transition-all" placeholder="name@domain.com">
+                                </div>
+                                <div>
+                                    <label for="topic" class="block text-xs font-bold text-slate-700 uppercase mb-1">เรื่องที่ต้องการติดต่อ</label>
+                                    <select id="topic" class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-primary-500/20 focus:border-primary-500 text-sm bg-white transition-all text-slate-600">
+                                        <option value="ทั่วไป">ทั่วไป/พูดคุย</option>
+                                        <option value="ขอคำอธิบายสื่อ">ขอคำปรึกษาแนวการสอน</option>
+                                        <option value="ติดต่องานวิทยากร">ติดต่องานบรรยายวิทยากร</option>
+                                        <option value="แจ้งลิงก์เสีย">แจ้งลิงก์ดาวน์โหลดใช้งานไม่ได้</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div>
+                                <label for="message" class="block text-xs font-bold text-slate-700 uppercase mb-1">รายละเอียดข้อความ</label>
+                                <textarea id="message" rows="4" required class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-primary-500/20 focus:border-primary-500 text-sm bg-white transition-all" placeholder="พิมพ์สิ่งที่คุณต้องการส่งหาครูที่นี่..."></textarea>
+                            </div>
+                            <button type="submit" class="w-full py-3.5 bg-primary-600 hover:bg-primary-700 text-white font-bold rounded-xl shadow-lg shadow-primary-100 transition-all text-sm flex items-center justify-center">
+                                <i class="fa-solid fa-paper-plane mr-2 text-xs"></i> ส่งข้อความถึงคุณครู
+                            </button>
+                        </form>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-primary-950 text-white pt-16 pb-8 border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 mb-12">
+                
+                <!-- Col 1 -->
+                <div class="space-y-4">
+                    <div class="flex items-center space-x-3">
+                        <div class="w-8 h-8 rounded-full bg-primary-500 flex items-center justify-center text-white font-bold">
+                            <i class="fa-solid fa-graduation-cap text-sm"></i>
+                        </div>
+                        <span class="text-lg font-bold tracking-tight text-white block">ครูอภิวัฒน์ แก้วดี</span>
+                    </div>
+                    <p class="text-xs text-primary-300/80 leading-relaxed">คลังวิทยาการแบบเปิดและคลังผลงานดิจิทัลเพื่อยกระดับทักษะและการพัฒนาการคิดอย่างเป็นระบบแก่นักเรียนไทยในยุคความรู้ไร้ขอบเขต</p>
+                </div>
+
+                <!-- Col 2 -->
+                <div class="space-y-4">
+                    <h4 class="font-bold text-sm text-white uppercase tracking-wider">ลิงก์ด่วน</h4>
+                    <ul class="space-y-2 text-xs text-primary-200/80">
+                        <li><a href="#home" class="hover:text-white transition-all">หน้าหลัก</a></li>
+                        <li><a href="#about" class="hover:text-white transition-all">ประวัติส่วนตัว</a></li>
+                        <li><a href="#portfolio" class="hover:text-white transition-all">พอร์ตโฟลิโอเด่น</a></li>
+                        <li><a href="#resources" class="hover:text-white transition-all">ห้องเรียนสื่อดิจิทัล</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 3 -->
+                <div class="space-y-4">
+                    <h4 class="font-bold text-sm text-white uppercase tracking-wider">ดาวน์โหลดข้อมูล</h4>
+                    <ul class="space-y-2 text-xs text-primary-200/80">
+                        <li><a href="#download" class="hover:text-white transition-all">เอกสารวิชาการ / PA</a></li>
+                        <li><a href="#download" class="hover:text-white transition-all">แผนการสอนวิทยาการคำนวณ</a></li>
+                        <li><a href="#download" class="hover:text-white transition-all">สไลด์นำเสนอ / Canva</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 4 -->
+                <div class="space-y-4">
+                    <h4 class="font-bold text-sm text-white uppercase tracking-wider">พันธกิจและเจตนารมณ์</h4>
+                    <p class="text-xs text-primary-300/70 leading-relaxed">
+                        "มุ่งมั่นพัฒนาวิชาชีพครู สร้างทรัพยากรการเรียนรู้แบบไม่มีค่าใช้จ่าย เพื่อโอกาสการเข้าถึงการศึกษาที่เท่าเทียมและมีประสิทธิภาพ"
+                    </p>
+                </div>
+
+            </div>
+
+            <!-- Lower footer border and copyright -->
+            <div class="pt-8 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between text-xs text-primary-300/60 text-center sm:text-left gap-4">
+                <p>© 2026 เว็บไซต์ครูอภิวัฒน์ แก้วดี. สงวนลิขสิทธิ์ทั้งหมดตามพระราชบัญญัติลิขสิทธิ์</p>
+                <div class="flex items-center gap-4">
+                    <a href="#home" class="hover:text-white">กลับไปด้านบน <i class="fa-solid fa-arrow-up ml-1"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- BACK TO TOP FLOATING BUTTON -->
+    <a href="#home" class="fixed bottom-6 right-6 z-40 w-12 h-12 rounded-full bg-primary-600 hover:bg-primary-700 text-white shadow-lg flex items-center justify-center hover:-translate-y-1 transition-all" id="btn-back-to-top" style="display: none;">
+        <i class="fa-solid fa-arrow-up"></i>
+    </a>
+
+    <!-- PREMIUM DETAILED VIEW MODAL -->
+    <div id="info-modal" class="fixed inset-0 z-50 overflow-y-auto hidden flex items-center justify-center bg-slate-900/60 backdrop-blur-sm p-4 animate-fade-in">
+        <div class="bg-white rounded-2xl max-w-lg w-full overflow-hidden shadow-2xl border border-slate-100">
+            <div class="p-6 border-b border-slate-100 flex items-center justify-between">
+                <h3 class="font-bold text-lg text-slate-900" id="modal-title">รายละเอียดหัวข้อ</h3>
+                <button onclick="closeModal()" class="w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 flex items-center justify-center text-slate-500">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+            <div class="p-6">
+                <p class="text-slate-600 text-sm leading-relaxed mb-6" id="modal-desc">
+                    รายละเอียดคำอธิบายผลงานของคุณครูอภิวัฒน์จะปรากฏตรงนี้อย่างครอบคลุม
+                </p>
+                <div class="bg-primary-50 p-4 rounded-xl text-xs text-primary-800 flex items-start space-x-2">
+                    <i class="fa-solid fa-circle-info mt-0.5"></i>
+                    <span>หากต้องการศึกษาคู่มือฉบับเต็มหรือดาวน์โหลดโปรดส่งข้อความหาคุณครูหรือดาวน์โหลดที่ "ศูนย์ดาวน์โหลด"</span>
+                </div>
+            </div>
+            <div class="p-6 bg-slate-50 border-t border-slate-100 flex justify-end">
+                <button onclick="closeModal()" class="px-5 py-2 rounded-xl bg-slate-200 hover:bg-slate-300 text-slate-700 font-medium text-xs transition-all">ปิดหน้าต่างนี้</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- CORE INTERACTIVE JAVASCRIPT -->
+    <script>
+        // 1. Mobile Menu Action Handler
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            const icon = document.getElementById('menu-icon');
+            if (menu.classList.contains('hidden')) {
+                menu.classList.remove('hidden');
+                icon.className = 'fa-solid fa-xmark text-xl';
+            } else {
+                menu.classList.add('hidden');
+                icon.className = 'fa-solid fa-bars text-xl';
+            }
+        }
+
+        // 2. Sticky Header shadow scroll behavior
+        window.addEventListener('scroll', function() {
+            const header = document.getElementById('main-header');
+            const backToTop = document.getElementById('btn-back-to-top');
+            
+            if (window.scrollY > 50) {
+                header.classList.add('shadow-md');
+                header.classList.add('py-1');
+            } else {
+                header.classList.remove('shadow-md');
+                header.classList.remove('py-1');
+            }
+
+            // Back to Top button toggling
+            if (window.scrollY > 300) {
+                backToTop.style.display = 'flex';
+            } else {
+                backToTop.style.display = 'none';
+            }
+        });
+
+        // 3. Contact Form Submission Logic (Fully client-side feedback)
+        function handleFormSubmit(event) {
+            event.preventDefault();
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const topic = document.getElementById('topic').value;
+            const msg = document.getElementById('message').value;
+
+            const feedback = document.getElementById('contact-feedback');
+            feedback.classList.remove('hidden');
+            feedback.className = 'mb-6 p-4 rounded-xl text-sm font-medium bg-emerald-100 text-emerald-800 border border-emerald-200';
+            feedback.innerHTML = `🌟 ขอบคุณ <strong>คุณ${name}</strong> ข้อความของท่านหัวข้อ <strong>"${topic}"</strong> ได้ถูกส่งไปยังระบบเมลจำลองของคุณครูเรียบร้อยแล้ว! เราจะรีบตอบกลับคุณที่ <u>${email}</u> โดยเร็วที่สุด`;
+            
+            // Clear fields after success
+            document.getElementById('contactForm').reset();
+        }
+
+        // 4. Modal Functions (Displays detailed info seamlessly)
+        function openModal(id, title, desc) {
+            const modal = document.getElementById('info-modal');
+            const mTitle = document.getElementById('modal-title');
+            const mDesc = document.getElementById('modal-desc');
+
+            mTitle.innerText = title;
+            mDesc.innerText = desc;
+            modal.classList.remove('hidden');
+        }
+
+        function openResourceModal(title, url) {
+            const modal = document.getElementById('info-modal');
+            const mTitle = document.getElementById('modal-title');
+            const mDesc = document.getElementById('modal-desc');
+
+            mTitle.innerText = title;
+            mDesc.innerHTML = `ยินดีที่จะพาคุณเข้าสู่แพลตฟอร์มการเรียนรู้ภายนอก:<br><br>👉 <a href="${url}" target="_blank" class="text-primary-600 font-bold hover:underline">${url}</a><br><br>กรุณาคลิกที่ลิงก์ด้านบนเพื่อเปิดดูข้อมูลและหน้าต่างสื่อบทเรียนออนไลน์`;
+            modal.classList.remove('hidden');
+        }
+
+        function closeModal() {
+            document.getElementById('info-modal').classList.add('hidden');
+        }
+
+        // 5. Trigger download event simulator
+        function triggerDownload(fileName) {
+            const modal = document.getElementById('info-modal');
+            const mTitle = document.getElementById('modal-title');
+            const mDesc = document.getElementById('modal-desc');
+
+            mTitle.innerText = "เตรียมการดาวน์โหลดไฟล์";
+            mDesc.innerHTML = `🎉 ระบบกำลังดำเนินการจัดเตรียมไฟล์ <strong>"${fileName}"</strong> สำหรับส่งไปยังเครื่องของคุณเรียบร้อยแล้ว!<br><br><span class="text-xs text-slate-500">(หมายเหตุ: นี่คือการจำลองการดาวน์โหลดในหน้าเว็บพอร์ตโฟลิโอของคุณครู สามารถใช้งานอัปโหลดจริงได้ทันที)</span>`;
+            modal.classList.remove('hidden');
+        }
+
+        // 6. Interactive Gallery Categorization Filter
+        function filterGallery(category) {
+            const items = document.querySelectorAll('.gallery-item');
+            const buttons = document.querySelectorAll('.filter-btn');
+
+            // Reset active styles on buttons
+            buttons.forEach(btn => {
+                btn.className = 'filter-btn px-5 py-2 text-xs sm:text-sm rounded-full bg-white text-slate-600 hover:bg-slate-100 font-medium border border-slate-200 transition-all';
+            });
+
+            // Set current active button style
+            const activeBtn = document.getElementById(`btn-${category}`);
+            if (activeBtn) {
+                activeBtn.className = 'filter-btn px-5 py-2 text-xs sm:text-sm rounded-full bg-primary-600 text-white font-medium shadow-sm transition-all';
+            }
+
+            // Show / Hide items with simple state animations
+            items.forEach(item => {
+                if (category === 'all' || item.classList.contains(category)) {
+                    item.style.display = 'block';
+                    setTimeout(() => {
+                        item.style.opacity = '1';
+                        item.style.transform = 'scale(1)';
+                    }, 50);
+                } else {
+                    item.style.opacity = '0';
+                    item.style.transform = 'scale(0.95)';
+                    setTimeout(() => {
+                        item.style.display = 'none';
+                    }, 200);
+                }
+            });
+        }
+    </script>
+</body>
+</html>
